@@ -50,7 +50,11 @@ You will see the location listed under 'Locations with this beer in stock'
 1. Click the profile button on the top right  
 Click 'Logout'  
 Login as admin/admin  
-
+Return to the homepage  
+Click 'Search Users'  
+Click 'Create New User'  
+Fill out the form and click 'Save'  
+The user has been created  
 
 1. Return to the homepage  
 Click 'Search Users'  
