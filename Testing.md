@@ -1,6 +1,7 @@
 # Tests
-## Each of these tests starts from the end of the test before it
-## You can return to the homepage at any time by clicking on 'Beer Finder' at the top left of the website
+
+### Each of these tests starts from the end of the test before it
+### You can return to the homepage at any time by clicking on 'Beer Finder' at the top left of the website
 
 1. Click 'Register'  
 Fill out the form and click 'Register'  
